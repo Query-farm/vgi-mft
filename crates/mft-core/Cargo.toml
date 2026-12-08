@@ -9,7 +9,7 @@ repository.workspace = true
 description = "Pure NTFS $MFT record-decode, path reconstruction, and timestomp heuristic engine for the vgi-mft VGI worker (no Arrow / no VGI deps)"
 
 [dependencies]
-mft = "0.7"
+mft = "0.10"
 jiff = "0.2"
 num-traits = "0.2"
 serde = { version = "1", features = ["derive"] }
